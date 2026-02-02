@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Will you be my valentine</title>
+</head>
+<body>
+    <div class="wrapper">
+        <main>
+            <img src="assets/10278927.jpg" alt="">
+            <div class="controls">
+                <button id="yes">Yes</button>
+                <button id="no">No</button>
+            </div>
+            <div class="letter" id="letter">
+                <h2>My Love</h2>
+                <p>
+                    Every day with you feels a little brighter and a little warmer. Your smile makes my worries fade, and your presence makes everything feel right. Thank you for being my happiness, my comfort, and my favorite person.
+                    <br></p>
+                    <span>Happy Valentine’s Day ❤️ <br>
+                    With all my love.</span>
+            </div>
+        </main>
+
+    </div>
+    
+
+
+    <script>
+        const yes = document.querySelector('#yes')
+        const no = document.querySelector('#no')
+        const letter = document.querySelector('#letter')
+        const controls = document.querySelector('.controls')
+        const img = document.querySelector('img')
+        
+        let yesPadding = 10
+        let count = 0;
+        no.addEventListener('click', ()=>{
+            increseSize()
+            yesPadding ++
+            if(count === 0){
+                no.style.top = '-400px'
+                count ++
+            }else if(count === 1){
+                no.style.top = '10px'
+                count --
+            }
+        })
+        function increseSize () {
+            yes.style.padding = `${yesPadding}px`
+        }
+        yes.addEventListener('click', ()=>{
+            letter.style.top = '150px'
+            controls.style.display = 'none'
+            img.style.display = 'none'
+        })
+       
+
+
+
+    </script>
+</body>
+</html>
